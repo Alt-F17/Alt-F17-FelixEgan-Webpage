@@ -1,0 +1,4 @@
+{
+  "note": "Known board identifiers. OW-<serial> comes from the board's serial number characteristic. Boards added in the app are kept in localStorage too.",
+  "boards": []
+}
